@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "imo-bench-algebra-001",
+      "ir_available": false,
+      "ir_reason": "requires_exactly_one_declared_search_variable",
+      "industrial_closed": [],
+      "pbae_closed": 0,
+      "verification_level": 2,
+      "verdict": "supported",
+      "api_requests": 0
+    },
+    {
+      "id": "imo-bench-algebra-002",
+      "ir_available": false,
+      "ir_reason": "task_kind_not_algebraic_classification",
+      "industrial_closed": [],
+      "pbae_closed": 0,
+      "verification_level": 2,
+      "verdict": "supported",
+      "api_requests": 0
+    },
+    {
+      "id": "imo-bench-algebra-003",
+      "ir_available": false,
+      "ir_reason": "task_kind_not_algebraic_classification",
+      "industrial_closed": [],
+      "pbae_closed": 0,
+      "verification_level": 4,
+      "verdict": "unresolved",
+      "api_requests": 0
+    }
+  ],
+  "passed": true
+}

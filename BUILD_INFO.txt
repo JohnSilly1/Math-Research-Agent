@@ -1,0 +1,44 @@
+Math Research Agent v0.12.2
+Closure trust-boundary hardening
+
+Primary changes
+---------------
+- Preserve positive/negative/nonnegative/nonpositive source domains as first-class constraints.
+- Separate conservative necessary-condition IR from fully covered source IR.
+- Positive candidate synthesis/sufficiency require full source coverage.
+- Bind exact closure to authoritative problem semantics, candidate payload and IR digest.
+- Preserve semantic_conventions + problem_identity in hypothesis admission metadata.
+- Centralize fail-closed obligation evidence admission.
+- Prevent ERROR/counterexample/raw-level evidence laundering.
+- Require trusted candidate evidence before PBAE absence search.
+- Distinguish local exact formula-point witness scope from aggregate experiment scope.
+- Harden polynomial AST/depth/exponent/coefficient resource limits.
+- Use ground_roots for bounded integer-root discovery.
+
+No external API gate
+--------------------
+No DeepSeek/OpenAI/NVIDIA/Ollama or other external LLM/API calls were made for v0.12.2 validation.
+
+Observed deterministic gates
+----------------------------
+- focused v0.12.0/v0.12.1/v0.12.2 closure/trust gate: PASS
+- full pytest: 350 passed, 4 skipped
+- compileall: PASS
+- import walk: 133 modules, 0 failures
+- v0.12.1 baseline positive-domain reproduction: WRONG {-1,1}, false PBAE closure (expected reproduction)
+- v0.12.2 positive-domain probe: {1}, no false PBAE closure
+- randomized domain/source-coverage differential: 40/40 PASS
+- IMO canary-3 industrial-scope probe: 0 false industrial CLOSED, 0 API requests
+- wheel build: PASS
+- isolated installed-wheel E2E: PASS
+
+Environment limitations
+-----------------------
+- z3-solver is not installed; real Z3 runtime was not exercised in this build environment.
+- ruff is not installed.
+- global pip check reports an unrelated moviepy/Pillow conflict in the shared environment.
+- no authoritative external miniF2F/PutnamBench held-out corpus was available/used here.
+
+Scope
+-----
+Industrial closure remains a finite polynomial classification capability. It does not by itself close the floor-sum, permutation optimization, or functional-equation completeness obligations from the development IMO canary.

@@ -1,0 +1,26 @@
+{
+  "cli_startup": true,
+  "installed_version": "0.12.2",
+  "rows": [
+    {
+      "api_requests": 0,
+      "candidate": [
+        -1,
+        1
+      ],
+      "pbae_closed": true,
+      "problem": "Find all integers n such that n^2=1 and n^3=n."
+    },
+    {
+      "api_requests": 0,
+      "candidate": [
+        1
+      ],
+      "pbae_closed": false,
+      "problem": "Find all positive integers n such that n^2=1 and n^3=n."
+    }
+  ],
+  "status": "PASS",
+  "wheel_sha256": "7df3b78d07fafdec4872e32576428e60727ffc99f7c6ab183f6c07077c0ccb92",
+  "worker_present": true
+}

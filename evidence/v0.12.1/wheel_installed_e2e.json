@@ -1,0 +1,13 @@
+{
+  "version": "0.12.1",
+  "module_path": "/mnt/data/mra_v0121_wheel_target_final/math_research_agent/__init__.py",
+  "pbae_status": "closed_symbolic",
+  "completeness_verified": true,
+  "backend": [
+    "sympy_groebner_complement"
+  ],
+  "cross_check": [
+    true
+  ],
+  "api_requests": 0
+}

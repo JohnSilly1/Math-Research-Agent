@@ -1,0 +1,7 @@
+{
+  "hard_timeout_status": "timeout",
+  "hard_timeout_elapsed_seconds": 0.0111,
+  "oversized_rejected": true,
+  "bool_candidate_rejected": true,
+  "background_process_model": "subprocess.communicate + kill on TimeoutExpired"
+}

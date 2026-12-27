@@ -1,0 +1,37 @@
+{
+  "problem": "Find all integers n such that n^2=1 and n^3=n.",
+  "candidate": [
+    -1,
+    1
+  ],
+  "experiments": [
+    [
+      "candidate_falsification",
+      "unsupported",
+      "UNCHECKED"
+    ],
+    [
+      "candidate_symbolic_check",
+      "symbolic_support",
+      "SYMBOLIC"
+    ],
+    [
+      "proof_by_absence",
+      "symbolic_support",
+      "SYMBOLIC"
+    ]
+  ],
+  "pbae_status": "closed_symbolic",
+  "completeness_verified": true,
+  "exact_closure": true,
+  "closed_backend": [
+    "sympy_groebner_complement"
+  ],
+  "cross_check_agreement": [
+    true
+  ],
+  "llm_api_requests": 0,
+  "stop_reason": "linear_fallback_complete",
+  "verification_level": "SYMBOLIC",
+  "verdict": "supported"
+}

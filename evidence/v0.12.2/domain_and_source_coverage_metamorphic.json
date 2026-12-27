@@ -1,0 +1,666 @@
+{
+  "random_seed": 1202,
+  "random_cases": [
+    {
+      "case": 0,
+      "qualifier": "all",
+      "roots": [
+        -2,
+        1
+      ],
+      "expected": [
+        -2,
+        1
+      ],
+      "actual": [
+        -2,
+        1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 1,
+      "qualifier": "all",
+      "roots": [
+        -2,
+        0
+      ],
+      "expected": [
+        -2,
+        0
+      ],
+      "actual": [
+        -2,
+        0
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 2,
+      "qualifier": "nonnegative",
+      "roots": [
+        2,
+        5
+      ],
+      "expected": [
+        2,
+        5
+      ],
+      "actual": [
+        2,
+        5
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 3,
+      "qualifier": "positive",
+      "roots": [
+        -4,
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 4,
+      "qualifier": "positive",
+      "roots": [
+        -5,
+        -2
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 5,
+      "qualifier": "all",
+      "roots": [
+        -4,
+        4
+      ],
+      "expected": [
+        -4,
+        4
+      ],
+      "actual": [
+        -4,
+        4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 6,
+      "qualifier": "positive",
+      "roots": [
+        -5,
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 7,
+      "qualifier": "nonnegative",
+      "roots": [
+        -4,
+        6
+      ],
+      "expected": [
+        6
+      ],
+      "actual": [
+        6
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 8,
+      "qualifier": "all",
+      "roots": [
+        -1,
+        0
+      ],
+      "expected": [
+        -1,
+        0
+      ],
+      "actual": [
+        -1,
+        0
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 9,
+      "qualifier": "negative",
+      "roots": [
+        -6,
+        -1
+      ],
+      "expected": [
+        -6,
+        -1
+      ],
+      "actual": [
+        -6,
+        -1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 10,
+      "qualifier": "positive",
+      "roots": [
+        -4,
+        -1
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 11,
+      "qualifier": "nonpositive",
+      "roots": [
+        -4,
+        4
+      ],
+      "expected": [
+        -4
+      ],
+      "actual": [
+        -4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 12,
+      "qualifier": "nonpositive",
+      "roots": [
+        -6,
+        -4
+      ],
+      "expected": [
+        -6,
+        -4
+      ],
+      "actual": [
+        -6,
+        -4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 13,
+      "qualifier": "nonpositive",
+      "roots": [
+        -4,
+        2
+      ],
+      "expected": [
+        -4
+      ],
+      "actual": [
+        -4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 14,
+      "qualifier": "nonnegative",
+      "roots": [
+        -4,
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 15,
+      "qualifier": "nonpositive",
+      "roots": [
+        -5,
+        6
+      ],
+      "expected": [
+        -5
+      ],
+      "actual": [
+        -5
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 16,
+      "qualifier": "nonpositive",
+      "roots": [
+        4,
+        5
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 17,
+      "qualifier": "nonpositive",
+      "roots": [
+        0,
+        6
+      ],
+      "expected": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 18,
+      "qualifier": "positive",
+      "roots": [
+        -6,
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 19,
+      "qualifier": "positive",
+      "roots": [
+        -5,
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 20,
+      "qualifier": "all",
+      "roots": [
+        1,
+        6
+      ],
+      "expected": [
+        1,
+        6
+      ],
+      "actual": [
+        1,
+        6
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 21,
+      "qualifier": "nonnegative",
+      "roots": [
+        -2,
+        5
+      ],
+      "expected": [
+        5
+      ],
+      "actual": [
+        5
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 22,
+      "qualifier": "nonnegative",
+      "roots": [
+        -5,
+        -2
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 23,
+      "qualifier": "negative",
+      "roots": [
+        -3,
+        1
+      ],
+      "expected": [
+        -3
+      ],
+      "actual": [
+        -3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 24,
+      "qualifier": "nonpositive",
+      "roots": [
+        -5,
+        5
+      ],
+      "expected": [
+        -5
+      ],
+      "actual": [
+        -5
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 25,
+      "qualifier": "negative",
+      "roots": [
+        -2,
+        2
+      ],
+      "expected": [
+        -2
+      ],
+      "actual": [
+        -2
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 26,
+      "qualifier": "all",
+      "roots": [
+        -3,
+        -1
+      ],
+      "expected": [
+        -3,
+        -1
+      ],
+      "actual": [
+        -3,
+        -1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 27,
+      "qualifier": "negative",
+      "roots": [
+        -6,
+        -3
+      ],
+      "expected": [
+        -6,
+        -3
+      ],
+      "actual": [
+        -6,
+        -3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 28,
+      "qualifier": "all",
+      "roots": [
+        -6,
+        1
+      ],
+      "expected": [
+        -6,
+        1
+      ],
+      "actual": [
+        -6,
+        1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 29,
+      "qualifier": "negative",
+      "roots": [
+        -1,
+        6
+      ],
+      "expected": [
+        -1
+      ],
+      "actual": [
+        -1
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 30,
+      "qualifier": "positive",
+      "roots": [
+        -2,
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 31,
+      "qualifier": "positive",
+      "roots": [
+        -2,
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 32,
+      "qualifier": "all",
+      "roots": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "actual": [
+        2,
+        3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 33,
+      "qualifier": "positive",
+      "roots": [
+        -3,
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 34,
+      "qualifier": "nonpositive",
+      "roots": [
+        -2,
+        2
+      ],
+      "expected": [
+        -2
+      ],
+      "actual": [
+        -2
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 35,
+      "qualifier": "negative",
+      "roots": [
+        2,
+        4
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 36,
+      "qualifier": "positive",
+      "roots": [
+        0,
+        6
+      ],
+      "expected": [
+        6
+      ],
+      "actual": [
+        6
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 37,
+      "qualifier": "negative",
+      "roots": [
+        -4,
+        2
+      ],
+      "expected": [
+        -4
+      ],
+      "actual": [
+        -4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 38,
+      "qualifier": "all",
+      "roots": [
+        1,
+        4
+      ],
+      "expected": [
+        1,
+        4
+      ],
+      "actual": [
+        1,
+        4
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "case": 39,
+      "qualifier": "nonnegative",
+      "roots": [
+        -4,
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "passed": true,
+      "ir_reason": "conservative_source_relation_translation"
+    }
+  ],
+  "trailing_condition_cases": [
+    {
+      "problem": "Find all integers n such that n^2=1 and n^3=n. Also require n>0.",
+      "source_constraint_complete": false,
+      "candidate_proposals": 0,
+      "ir_reason": "conservative_source_relation_translation"
+    },
+    {
+      "problem": "Find all integers n such that n^2=1 and n^3=n. Assume n is positive.",
+      "source_constraint_complete": false,
+      "candidate_proposals": 0,
+      "ir_reason": "conservative_source_relation_translation"
+    }
+  ],
+  "passed": true
+}

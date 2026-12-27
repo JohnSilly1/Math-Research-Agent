@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "imo-bench-algebra-001",
+    "verdict": "supported",
+    "level": "SAMPLED_TESTS",
+    "industrial_closed": false,
+    "pbae": [
+      {
+        "hypothesis_id": "H1",
+        "status": "partial",
+        "completeness_verified": false,
+        "backends": [
+          {
+            "backend": "sympy_groebner_complement",
+            "status": "unsupported",
+            "reason": "No conservative algebraic constraint IR is available."
+          },
+          {
+            "backend": "z3_smt_complement",
+            "status": "unavailable",
+            "reason": "z3-solver is not installed; SMT closure is unavailable, not silently emulated."
+          }
+        ]
+      }
+    ],
+    "api": 0
+  },
+  {
+    "case_id": "imo-bench-algebra-002",
+    "verdict": "supported",
+    "level": "SAMPLED_TESTS",
+    "industrial_closed": false,
+    "pbae": [
+      {
+        "hypothesis_id": "H1",
+        "status": "partial",
+        "completeness_verified": false,
+        "backends": [
+          {
+            "backend": "sympy_groebner_complement",
+            "status": "unsupported",
+            "reason": "No conservative algebraic constraint IR is available."
+          },
+          {
+            "backend": "z3_smt_complement",
+            "status": "unavailable",
+            "reason": "z3-solver is not installed; SMT closure is unavailable, not silently emulated."
+          }
+        ]
+      }
+    ],
+    "api": 0
+  },
+  {
+    "case_id": "imo-bench-algebra-003",
+    "verdict": "unresolved",
+    "level": "SYMBOLIC",
+    "industrial_closed": false,
+    "pbae": [
+      {
+        "hypothesis_id": "H1",
+        "status": "partial",
+        "completeness_verified": false,
+        "backends": [
+          {
+            "backend": "sympy_groebner_complement",
+            "status": "unsupported",
+            "reason": "No conservative algebraic constraint IR is available."
+          },
+          {
+            "backend": "z3_smt_complement",
+            "status": "unavailable",
+            "reason": "z3-solver is not installed; SMT closure is unavailable, not silently emulated."
+          }
+        ]
+      }
+    ],
+    "api": 0
+  }
+]
