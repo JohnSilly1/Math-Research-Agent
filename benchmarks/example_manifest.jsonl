@@ -1,0 +1,2 @@
+{"id":"smoke-divisibility-1","source":"local-smoke","split":"test","problem_text":"Prove that n^3 - n is divisible by 6 for every integer n.","expected_verdict":"supported","expected_level":4,"tags":["number-theory","divisibility"]}
+{"id":"smoke-counterexample-1","source":"local-smoke","split":"test","problem_text":"Find counterexample to all odd numbers are prime.","expected_verdict":"refuted","expected_level":2,"tags":["number-theory","counterexample"]}

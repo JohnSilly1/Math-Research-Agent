@@ -1,0 +1,10 @@
+{
+  "cached_input_cost": 0.0,
+  "cached_prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_total_cost": 0.0,
+  "input_cost": 0.0,
+  "output_cost": 0.0,
+  "prompt_tokens": 0,
+  "uncached_prompt_tokens": 0
+}

@@ -1,0 +1,17 @@
+{
+  "batch_size": 500,
+  "candidate_limit": 500,
+  "embedder": "math-normalized-hash-v1",
+  "embedding_dimensions": 384,
+  "index_semantics": "SQL prefilter plus exact cosine over at most candidate_limit rows; not ANN",
+  "insert_records_per_second": 2866.051,
+  "insert_total_ms": 3489.121,
+  "numpy_acceleration": true,
+  "query_repeats": 20,
+  "record_count": 10000,
+  "result_count": 5,
+  "search_max_ms": 77.686,
+  "search_median_ms": 64.169,
+  "search_p95_ms": 67.08,
+  "sqlite_bytes": 47226880
+}

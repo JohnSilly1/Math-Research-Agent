@@ -1,0 +1,1 @@
+{"id":"formal-divisibility-1","source":"local-formal-example","split":"test","problem_text":"Prove that n^3 - n is divisible by 6 for every integer n.","expected_verdict":"proven","expected_level":5,"theorem_name":"formal_divisibility_1","lean_statement":"theorem formal_divisibility_1 (n : ℤ) : (6 : ℤ) ∣ n^3 - n","lean_imports":["Mathlib"],"tags":["number-theory","formal"]}
