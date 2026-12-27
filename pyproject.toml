@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "math-research-agent"
+version = "0.12.2"
+description = "An inspectable mathematical research operating system with frontier exploration, cross-domain analogies, open-problem workspaces, and verified proof search."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.6",
+  "sympy>=1.12",
+]
+
+[project.optional-dependencies]
+memory = [
+  "sentence-transformers>=3.0",
+]
+deepseek = [
+  "openai>=1.50",
+]
+nvidia = [
+  "openai>=1.50",
+]
+api = [
+  "openai>=1.50",
+]
+smt = [
+  "z3-solver>=4.13",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.4",
+]
+
+[project.scripts]
+math-research-agent = "math_research_agent.app.cli:main"
+math-research-benchmark = "math_research_agent.benchmark.cli:main"
+math-research-smoke = "math_research_agent.benchmark.smoke_cli:main"
+math-research-cost = "math_research_agent.benchmark.cost:main"
+math-research-conjectures = "math_research_agent.conjectures.cli:main"
+math-research-train-search = "math_research_agent.learning.cli:main"
+math-research-compress-proofs = "math_research_agent.proof_search.compression_cli:main"
+math-research-curriculum = "math_research_agent.learning.curriculum_cli:main"
+math-research-mine-schemas = "math_research_agent.proof_search.schema_cli:main"
+math-research-lean-search = "math_research_agent.formal.tactic_search_cli:main"
+math-research-train-lean-critic = "math_research_agent.learning.lean_critic_cli:main"
+math-research-frontier = "math_research_agent.proof_search.frontier_cli:main"
+math-research-analogies = "math_research_agent.literature.analogy_cli:main"
+math-research-open-problem = "math_research_agent.open_problems.cli:main"
+math-research-validate-completeness-slice = "math_research_agent.benchmark.completeness_slice:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "unit: isolated deterministic component test",
+  "integration: multiple project components exercised together",
+  "e2e: end-to-end agent workflow without external services",
+  "external: requires an external runtime such as Lean/Mathlib",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.setuptools.packages.find]
+include = ["math_research_agent*"]
+exclude = ["tests*", "benchmarks*", "evidence*"]
